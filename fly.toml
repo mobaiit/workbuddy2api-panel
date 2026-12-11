@@ -1,0 +1,15 @@
+app = "workbuddy2api-panel"
+primary_region = "nrt"
+
+[http_service]
+auto_start_machines = true
+auto_stop_machines = false
+force_https = true
+internal_port = 7_863
+min_machines_running = 1
+processes = [ "app" ]
+
+[[vm]]
+cpu_kind = "shared"
+cpus = 1
+memory = "256mb"
