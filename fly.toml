@@ -1,13 +1,23 @@
-app = "workbuddy2api-panel"
+app = "wbApp"
 primary_region = "nrt"
 
+[build]
+  dockerfile = "Dockerfile"
+
+[[mounts]]
+  source = "wb_data"
+  destination = "/app/data"
+
+[env]
+  TZ = "Asia/Shanghai"
+  WB2A_AUTH_DIR = "/app/data/auths"
+
 [http_service]
-auto_start_machines = true
-auto_stop_machines = false
-force_https = true
-internal_port = 7_863
-min_machines_running = 1
-processes = [ "app" ]
+  internal_port = 7863
+  force_https = true
+  auto_stop_machines = false
+  auto_start_machines = true
+  min_machines_running = 1
 
 [[vm]]
 cpu_kind = "shared"
