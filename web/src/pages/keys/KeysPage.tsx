@@ -207,7 +207,7 @@ function KeyRow({ k, onEdit, onShowGuide, onOpenUsage }: { k: ApiKey; onEdit: ()
 
   const expMs = timeMs(k.expires_at)
   return (
-    <Surface<'li'> variant="secondary" render={(props) => <li {...props} />} className="flex flex-col gap-3 rounded-2xl p-3">
+    <Surface<'li'> variant="secondary" render={(props) => <li {...props} />} className="flex flex-col gap-3 rounded-2xl p-3.5">
       <div className="flex flex-wrap items-start gap-2">
         <div className="flex min-w-0 flex-col gap-0.5">
           <div className="flex flex-wrap items-center gap-2">
